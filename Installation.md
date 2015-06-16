@@ -2,9 +2,9 @@
 ```
 git clone git://github.com/pb-cdunn/FALCON-integrate.git
 cd FALCON-integrate
-#git checkout origin/diconsensus
+git checkout -t origin/diconsensus
 make pre
-make virtualenv  # assuming you have virtualenv
+make virtualenv
 make -j install
 #make test  # not ready yet
 ```
