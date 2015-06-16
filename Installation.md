@@ -37,7 +37,7 @@ We will need two python packges, `pypeFLOW` and `FALCON`, and we need to compile
 **DALINGER** and **DAZZ_DB** code and put the binary executables into the virtual environment.
 
 These are all [*git submodules*](http://www.git-scm.com/book/en/v2/Git-Tools-Submodules)
-of **FALCON-modules**.
+of **FALCON-integrate**.
 
 ## Testing
 We will test by assembling reads from E. coli.
@@ -60,12 +60,9 @@ virtualenv --no-site-packages  --always-copy   $FC
 which python
 ## $WORK/fc_env/bin/python
 
-# Fetch other dependencies.
-git clone git://github.com/pb-cdunn/FALCON-modules.git
-
 # Fetch submodules.
-cd FALCON-modules
 git submodule update --init
+
 ## Submodule 'DALIGNER' (git://github.com/pb-jchin/DALIGNER.git) registered for path 'DALIGNER'
 ## Submodule 'DAZZ_DB' (git://github.com/pb-jchin/DAZZ_DB.git) registered for path 'DAZZ_DB'
 ## Submodule 'FALCON' (git://github.com/PacificBiosciences/FALCON.git) registered for path 'FALCON'
@@ -90,8 +87,6 @@ cd DALIGNER
 make
 cp daligner daligner_p DB2Falcon HPCdaligner LA4Falcon LAmerge LAsort  $FC/bin
 cd ..
-
-cd ..  # $WORK
 
 # Test the installation.
 mkdir -p ecoli_test
