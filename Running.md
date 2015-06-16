@@ -1,6 +1,7 @@
 # Running `fc_run.py`
 After [[installation|Installation]], it is easy to start the assembly process like this,
 ```
+    . fc_env/bin/activate  # or wherever your virtualenv lives
     fc_run.py fc_run.cfg
 ```
 Here is an example of `fc_run.cfg` for a small E. coli assembly,
