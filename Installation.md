@@ -1,6 +1,6 @@
 # The easy way
 ```
-git clone git://github.com/pb-cdunn/FALCON-integrate.git
+git clone git://github.com/PacificBiosciences/FALCON-integrate.git
 cd FALCON-integrate
 git checkout -t origin/diconsensus
 make pre
