@@ -1,0 +1,1 @@
+[Continuous integration](https://travis-ci.org/PacificBiosciences/FALCON-integrate/): [![Build Status](https://travis-ci.org/PacificBiosciences/FALCON-integrate.svg?branch=master)](https://travis-ci.org/PacificBiosciences/FALCON-integrate)

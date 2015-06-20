@@ -1,3 +1,4 @@
-Welcome to the FALCON-integrate wiki!
+**FALCON-integrate** is an integration package for [**FALCON**](https://github.com/PacificBiosciences/FALCON/wiki) and its dependencies (Gene Meyers' [**DALIGNER**](https://github.com/PacificBiosciences/DALIGNER), [**DAZZ_DB**](https://github.com/PacificBiosciences/DAZZ_DB), *etc.*).
 
-The "Testing" section remains a Work-In-Progress. It might not work for the `master` branch, where you still need to set it up manually, but try `diconsensus`.
+* [[Installation]]
+* [Testing](https://github.com/pb-cdunn/FALCON-examples/wiki)
