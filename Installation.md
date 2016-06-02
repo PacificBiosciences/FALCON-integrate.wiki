@@ -1,5 +1,7 @@
 # The easy way
 ```
+unset PYTHONPATH
+export PYTHONPATH
 git clone git://github.com/PacificBiosciences/FALCON-integrate.git
 cd FALCON-integrate
 git checkout 0.4.0  # or whatever version you want
@@ -34,3 +36,11 @@ We use git's tagging feature to track a set of particular combination of submodu
 [makefile]:
   https://github.com/PacificBiosciences/FALCON-integrate/blob/master/makefile
   "GNU makefile"
+
+### `PYTHONPATH`
+Note that Python checks `PYTHONPATH` directories ahead of `site-packages/`. That's just how Python works. So if you are using **virtualenv**, you must beware anything which already exists in your `PYTHONPATH`. Or simply unset it.
+
+On the other hand, if you *want* to set your own `PYTHONPATH`, then as an alternative to **virtualenv**, you could use your own `PYTHONUSERBASE` directory.
+
+*    https://pip.pypa.io/en/stable/user_guide/#user-installs
+*    https://www.python.org/dev/peps/pep-0370/
