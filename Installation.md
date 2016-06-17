@@ -13,6 +13,7 @@ make test  # to run a simple one
 ```
 
 # The Hard Way on CentOS 7
+```bash
 unset PYTHONPATH
 export PYTHONPATH
 git clone git://github.com/PacificBiosciences/FALCON-integrate.git
