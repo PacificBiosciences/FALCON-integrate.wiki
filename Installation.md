@@ -1,4 +1,4 @@
-# The easy way
+# The easy way #
 ```
 unset PYTHONPATH
 export PYTHONPATH
@@ -14,13 +14,13 @@ make test  # to run a simple one
 
 # The Hard Way on CentOS 7
 ```bash
-unset PYTHONPATH
-export PYTHONPATH
-git clone git://github.com/PacificBiosciences/FALCON-integrate.git
-cd FALCON-integrate
-git checkout 0.4.0  # or whatever version you want
-make init
-make virtualenv
+$ unset PYTHONPATH
+$ export PYTHONPATH
+$ git clone git://github.com/PacificBiosciences/FALCON-integrate.git
+$ cd FALCON-integrate
+$ git checkout 0.4.0  # or whatever version you want
+$ make init
+$ make virtualenv
 mkdir -p /home/UNIXHOME/mlakata/git/FALCON-integrate/fc_env
 python2.7 virtualenv/virtualenv.py --no-site-packages  --always-copy /home/UNIXHOME/mlakata/git/FALCON-integrate/fc_env
 Cannot find file lib (bad symlink)
@@ -82,8 +82,13 @@ Traceback (most recent call last):
     % (cmd_desc, proc.returncode))
 OSError: Command /home/UNIXHOME/mlaka...fc_env/bin/python2.7 - setuptools pip wheel failed with error code 1
 make: *** [virtualenv] Error 1
-
+$ cd ..
+$ rm -rf FALCON-integrate
+$ ssh login14-biofx01
 ```
+
+now continue the instructions in [The easy way](#the-easy-way).
+
 
 ## Explanation
 A small [makefile][] in **[FALCON-integrate][]** uses a pattern-matching rule ([`%:`](http://www.gnu.org/software/make/manual/make.html#Pattern-Rules)) to delegate most targets to a larger makefile in **[FALCON-make][]**, within a Python **[virtualenv][]**.
