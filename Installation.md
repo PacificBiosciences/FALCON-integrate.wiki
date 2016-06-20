@@ -3,6 +3,7 @@
 git clone git://github.com/PacificBiosciences/FALCON-integrate.git
 cd FALCON-integrate
 git checkout master  # or whatever version you want
+rm -rf fc_env virtualenv  # necessary if you are upgrading from an older git revision
 make init
 source env.sh
 make config-edit-user
