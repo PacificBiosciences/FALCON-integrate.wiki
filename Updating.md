@@ -1,4 +1,4 @@
-See [Introduction](../Introduction) for more explanation.
+See [Installation](../Installation) for more explanation.
 
 ## Using a "standard" Python installation
 ```sh
