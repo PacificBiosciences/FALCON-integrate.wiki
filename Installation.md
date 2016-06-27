@@ -1,9 +1,8 @@
-# The easy way
+# The easy way (in a new directory):
 ```
 git clone git://github.com/PacificBiosciences/FALCON-integrate.git
 cd FALCON-integrate
 git checkout master  # or whatever version you want
-rm -rf fc_env virtualenv  # necessary if you are upgrading from an older git revision
 make init
 source env.sh
 make config-edit-user
@@ -83,7 +82,7 @@ Before running tests, you need to add the new `bin` to your `PATH`. E.g.
     export PATH=${PYTHONUSERBASE}/bin
 
 ## Explanation
-A [makefile][] in **[FALCON-integrate][]** calls into the makefile in **[FALCON-make][]**, possibly within a Python **[virtualenv][]**.
+A [makefile][] in **[FALCON-integrate][]** calls into the makefile in **[FALCON-make][]**, possibly within a Python **virtualenv**.
 
 **[FALCON-make][]** builds and installs the dependencies, and runs a smoke test in **[FALCON-examples][]**.
 
