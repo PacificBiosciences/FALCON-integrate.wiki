@@ -1,4 +1,4 @@
-# The easy way (in a new directory):
+# The easy way (in a new directory and assuming your default python is in version `2.7.*`):
 ```
 git clone git://github.com/PacificBiosciences/FALCON-integrate.git
 cd FALCON-integrate
