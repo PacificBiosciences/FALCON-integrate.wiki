@@ -1,4 +1,7 @@
-# The easy way (in a new directory and assuming your default python is in version `2.7.*`):
+# The easy way (in a new directory):
+
+Please ensure your default python version is 2.7.9.
+
 ```
 git clone git://github.com/PacificBiosciences/FALCON-integrate.git
 cd FALCON-integrate
