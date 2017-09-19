@@ -6,7 +6,7 @@ Please ensure your default python version is 2.7.9.
 export GIT_SYM_CACHE_DIR=~/.git-sym-cache # to speed things up
 git clone git://github.com/PacificBiosciences/FALCON-integrate.git
 cd FALCON-integrate
-git checkout master  # or whatever version you want
+git checkout develop  # or whatever version you want
 git submodule update --init # Note: You must do this yourself! No longer via `make init`.
 make init
 source env.sh
