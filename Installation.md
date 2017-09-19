@@ -7,7 +7,7 @@ export GIT_SYM_CACHE_DIR=~/.git-sym-cache # to speed things up
 git clone git://github.com/PacificBiosciences/FALCON-integrate.git
 cd FALCON-integrate
 git checkout develop  # or whatever version you want
-git submodule update --init # Note: You must do this yourself! No longer via `make init`.
+git submodule update --init --recursive # Note: You must do this yourself! No longer via `make init`.
 make init
 source env.sh
 make config-edit-user
