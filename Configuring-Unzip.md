@@ -30,6 +30,7 @@ For more information, see [pypeFLOW wiki](https://github.com/PacificBiosciences/
 
 Some but not all of these tasks are parallel jobs.
 
+----
 #### Section `job.step.unzip.phasing`
 (An alias is `job.step.unzip.blasr_aln`, but we might someday stop using blasr there.)
 
@@ -50,6 +51,7 @@ And also
 python -m falcon_unzip.mains.graphs_to_h_tigs_2 apply
 ```
 
+----
 #### Section `job.step.unzip.hasm`
 ```
 python -m falcon_unzip.mains.ovlp_filter_with_phase_strict
@@ -61,6 +63,7 @@ And also
 # GFA generation
 ```
 
+----
 #### Section `job.step.unzip.track_reads`
 ```
 python -m falcon_unzip.mains.rr_ctg_track --base-dir={params.topdir} --output={output.rawread_to_contigs}
@@ -87,6 +90,7 @@ And
 python -m falcon_unzip.mains.bam_segregate
 ```
 
+----
 #### Section `job.step.unzip.quiver`
 ```
 samtools faidx
