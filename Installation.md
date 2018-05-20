@@ -83,8 +83,8 @@ You also need a fairly recent version of **git**, at least `1.7` for full submod
 ### PATH
 Before running tests, you need to add the new `bin` to your `PATH`. E.g.
 
-    export PYTHONUSERBASE=$(python -c 'import site; print site.userbase')
-    export PATH=${PYTHONUSERBASE}/bin
+    export PYTHONUSERBASE=$(python -c 'import site; print site.USER_BASE')
+    export PATH=${PYTHONUSERBASE}/bin:$PATH
 
 ## Explanation
 A [makefile][] in **[FALCON-integrate][]** calls into the makefile in **[FALCON-make][]**, possibly within a Python **virtualenv**.
