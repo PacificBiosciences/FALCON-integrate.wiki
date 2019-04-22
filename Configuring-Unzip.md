@@ -22,6 +22,9 @@ There are several specific sections available:
 * `job.step.unzip.hasm`
 * `job.step.unzip.track_reads`
 * `job.step.unzip.quiver`
+Sections specific to CCS assembly:
+* `job.step.unzip.minimap`
+* `job.step.unzip.polish` (polish replaces quiver section)
 
 For more information, see [pypeFLOW wiki](https://github.com/PacificBiosciences/pypeFLOW/wiki/Configuration).
 
